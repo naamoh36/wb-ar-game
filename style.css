@@ -34,3 +34,22 @@ button { font:inherit; color:inherit; cursor:pointer; touch-action:manipulation;
 #found { position:absolute; inset:auto 0 0; display:grid; justify-items:center; gap:14px; padding:22px 20px var(--bottom); background:var(--night); border-radius:22px 22px 0 0; text-align:center; }
 #found h2 { font-size:1.5rem; font-weight:600; line-height:1.4; }
 #found .gold { width:min(100%,380px); }
+
+#album { height:100dvh; display:flex; flex-direction:column; align-items:center; gap:12px; padding:var(--top) var(--side) var(--bottom); overflow-y:auto; }
+#album header { width:100%; max-width:560px; display:grid; grid-template-columns:52px 1fr 52px; align-items:center; text-align:center; }
+#album h2 { font-size:1.5rem; font-weight:600; line-height:1.4; }
+#score { font-size:1.25rem; font-weight:600; color:var(--gold); }
+#cards { flex:1 0 auto; width:100%; max-width:560px; padding:0; list-style:none; display:grid; grid-template-columns:1fr 1fr; grid-auto-rows:1fr; gap:12px; }
+#cards li { display:flex; flex-direction:column; align-items:center; justify-content:flex-end; padding:12px 8px 10px; border:3px solid #5A44A8; border-radius:18px; background:#33246E; text-align:center; line-height:1.4; }
+#cards img { flex:1 1 96px; min-height:96px; height:0; max-width:100%; object-fit:contain; filter:brightness(0) opacity(.6); }
+#cards h3 { margin-top:6px; font-size:1.15rem; font-weight:600; }
+#cards strong { font-weight:600; color:var(--light); }
+#cards p { font-size:.95rem; }
+#cards .got { border-color:var(--gold); background:#4A35A0; }
+#cards .got img { filter:none; }
+#say { font-weight:600; text-align:center; }
+#say:empty { display:none; }
+#album > .gold { flex:none; width:100%; max-width:380px; }
+#album > .link { flex:none; margin-top:-4px; }
+#aim { position:absolute; left:50%; top:46%; translate:-50% -50%; width:min(72vw,60dvh,420px); aspect-ratio:1; border-radius:24px; border:5px solid var(--gold); box-shadow:0 0 0 200vmax #0D073099; pointer-events:none; }
+@media (prefers-reduced-motion:no-preference) { #cards .fresh img { animation:pop .7s .15s both; } @keyframes pop { from { transform:scale(.4); } 60% { transform:scale(1.15); } } }

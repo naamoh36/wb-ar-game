@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;600&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=261228010138">
 </head>
 <body>
 <main>
@@ -19,23 +19,32 @@
     <div class="gang" aria-hidden="true"><img src="assets/dino-orange.webp" alt=""><img src="assets/dino-blue.webp" alt=""><img src="assets/dino-pink.webp" alt=""><img src="assets/dino-grey.webp" alt=""></div>
     <div class="foot">
       <h1>ไดโนเสาร์ซ่อนอยู่รอบตัวคุณ</h1>
-      <p>ยกมือถือขึ้นส่อง แล้วหมุนตัวตามหา</p>
+      <p>ยกมือถือขึ้นส่อง แล้วหมุนตัวตามหาให้ครบ 4 ตัว</p>
       <button class="gold" id="start">เริ่มล่า</button>
     </div>
+  </section>
+
+  <section id="album" class="page" hidden>
+    <header><button class="icon" id="album-back" aria-label="กลับหน้าแรก"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><h2>สมุดสะสม</h2><b id="score"></b></header>
+    <ul id="cards"></ul>
+    <p id="say" role="status"></p>
+    <button class="gold" id="scan">สแกนป้าย</button>
+    <button class="link" id="reset" hidden>เริ่มเล่นใหม่</button>
   </section>
 
   <section id="play" hidden>
     <video id="video" playsinline muted autoplay></video>
     <canvas id="view" aria-label="ภาพจากกล้องพร้อมตัวละครที่ซ่อนอยู่"></canvas>
     <header>
-      <button class="icon" id="back" aria-label="กลับหน้าแรก"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="icon" id="back" aria-label="กลับไปสมุดสะสม"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
       <canvas id="radar" aria-hidden="true"></canvas>
     </header>
+    <div id="aim" aria-hidden="true" hidden></div>
     <p id="cue" role="status"></p>
     <div id="notice" role="status" hidden><p></p><button class="gold" id="retry" hidden>ลองอีกครั้ง</button><button class="link" id="nocam" hidden>เล่นโดยไม่ใช้กล้อง</button></div>
-    <div id="found" hidden><h2></h2><button class="gold" id="next">หาตัวต่อไป</button></div>
+    <div id="found" hidden><h2></h2><button class="gold" id="next">ดูสมุดสะสม</button></div>
   </section>
 </main>
-<script type="module" src="app.js"></script>
+<script type="module" src="app.js?v=261228010138"></script>
 </body>
 </html>

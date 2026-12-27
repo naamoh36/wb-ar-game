@@ -1,5 +1,5 @@
-import { CONFIG, ACTORS } from './config.js';
-import { heading, pitchOf, project, wrap } from './look.js';
+import { CONFIG, ACTORS } from './config.js?v=261228010138';
+import { heading, pitchOf, project, wrap } from './look.js?v=261228010138';
 
 const RAD = Math.PI / 180;
 const load = (src) => { const i = new Image(); i.src = src; return i; };

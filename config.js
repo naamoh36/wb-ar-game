@@ -15,3 +15,16 @@ export const ACTORS = [
   { id: 'orange', name: 'Koco', img: 'dino-orange.webp', tall: 1.2 },
   { id: 'grey', name: 'Johnny', img: 'dino-grey.webp', tall: 1.45 },
 ];
+
+// ที่อยู่เว็บ ใช้สร้าง QR บนป้าย
+export const SITE = 'https://naamoh36.github.io/wb-ar-game/';
+
+// ป้ายแต่ละจุด: actor = ตัวละครที่ซ่อนอยู่, room = ชื่อห้อง, hint = คำใบ้
+// code = รหัสใน QR ถ้าเปลี่ยนต้องพิมพ์ป้ายใหม่
+// *** ชื่อห้องและคำใบ้ตอนนี้เป็นตัวอย่าง แก้ให้ตรงกับงานจริงก่อนวันงาน ***
+export const SPOTS = [
+  { code: 'K7RM2Q', actor: 'blue', room: 'ห้องที่ 1', hint: 'ใกล้ประตูทางเข้า' },
+  { code: 'W4XJ9T', actor: 'pink', room: 'ห้องที่ 2', hint: 'ข้างชั้นหนังสือ' },
+  { code: 'H8PC3V', actor: 'orange', room: 'ห้องที่ 3', hint: 'มุมที่มีของเล่น' },
+  { code: 'N5ZD6F', actor: 'grey', room: 'ห้องที่ 4', hint: 'ริมหน้าต่างบานใหญ่' },
+];
